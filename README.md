@@ -5,10 +5,10 @@ Based on Ubuntu 24.04 LTS.
 
 ## Download
 
-**Easiest (Windows):** download [`GET-TactiOS.bat`](https://github.com/TXYTXD/TactiOS/releases/download/v1.0.1-lite/GET-TactiOS.bat) and double-click it.
-It downloads the ISO, resumes if your internet drops, and checks the file.
+**Easiest (Windows):** download [`GET-TactiOS.bat`](https://raw.githubusercontent.com/TXYTXD/TactiOS/main/GET-TactiOS.bat) (right-click → Save link as) and double-click it.
+It downloads the 14 pieces in [`iso/`](iso), joins them into the ISO and checks it. If your internet drops, run it again — finished pieces are kept.
 
-**Direct:** [TactiOS-1.0.1-Lite-amd64.iso](https://github.com/TXYTXD/TactiOS/releases/download/v1.0.1-lite/TactiOS-1.0.1-Lite-amd64.iso) (1.29 GB)
+**Manual:** download all 14 files in [`iso/`](iso) and join them in order (Windows: `copy /b` them together; Linux/Mac: `cat TactiOS-1.0.1-Lite.iso.*.part > TactiOS-1.0.1-Lite-amd64.iso`).
 SHA-256: `3944b670d77993858739f2c503cf24ed7c3a1221fe253870e0f5ada7d7c898ed`
 
 ## Install
